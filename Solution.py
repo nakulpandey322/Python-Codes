@@ -1,9 +1,9 @@
+
 class Solution:
     def numIslands(self, grid: list[list[str]]) -> int:
         if not grid:
             return 0
-        
-        rows, cols = len(grid), len(grid[0])
+                rows, cols = len(grid), len(grid[0])
         island_count = 0
         
         def dfs(r, c):
